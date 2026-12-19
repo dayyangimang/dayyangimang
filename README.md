@@ -4,7 +4,7 @@
 
 ### Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,vscode,js,ts,py,html,css" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=git,js,py,cpp,html,vscode,nodejs,nextjs" alt="Tech Stack" />
 </p>
 
 ### GitHub Stats
