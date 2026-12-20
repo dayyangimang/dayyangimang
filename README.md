@@ -4,16 +4,7 @@
 
 ### Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,js,py,cpp,html,vscode,nodejs,nextjs" height="48" alt="Tech Stack" />
-  <a href="https://github.com/dayyangimang" title="9router">
-    <img src="./9router-icon.svg" height="48" alt="9router" />
-  </a>
-  <a href="https://claude.ai" title="Claude">
-    <img src="./claude-icon.svg" height="48" alt="Claude" />
-  </a>
-  <a href="https://gemini.google.com" title="Gemini">
-    <img src="./gemini-icon.svg" height="48" alt="Gemini" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=git,js,py,cpp,html,vscode,nodejs,nextjs,rust,linux,figma" alt="Tech Stack" />
 </p>
 
 ### Stats
