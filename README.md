@@ -6,6 +6,11 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,js,py,cpp,html,vscode,nodejs,nextjs" alt="Tech Stack" />
 </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/9router-111827?style=for-the-badge" alt="9router" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+</p>
 
 ### Stats
 <p align="center">
